@@ -29,16 +29,16 @@
         "BHEL (Main)": {
             "entry_date": "2026-11-19 07:18",
             "entry_price": 430.25,
-            "highest": 435.0,
+            "highest": 446.35,
             "target": 537.8125,
-            "stop": 391.5
+            "stop": 401.71500000000003
         },
         "Graphite India (Ancillary)": {
             "entry_date": "2026-11-23 11:49",
             "entry_price": 789.9,
-            "highest": 796.0,
+            "highest": 813.65,
             "target": 987.375,
-            "stop": 716.4
+            "stop": 732.285
         },
         "Kaynes Technology": {
             "entry_date": "2026-11-25 11:57",
