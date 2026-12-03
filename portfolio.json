@@ -36,16 +36,16 @@
         "Graphite India (Ancillary)": {
             "entry_date": "2026-11-23 11:49",
             "entry_price": 789.9,
-            "highest": 820.5,
+            "highest": 834.4,
             "target": 987.375,
-            "stop": 738.45
+            "stop": 750.96
         },
         "Kaynes Technology": {
             "entry_date": "2026-11-25 11:57",
             "entry_price": 2698.0,
-            "highest": 2809.0,
+            "highest": 2940.0,
             "target": 3372.5,
-            "stop": 2528.1
+            "stop": 2646.0
         }
     },
     "closed_trades": [
