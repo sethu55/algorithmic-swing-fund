@@ -6,7 +6,7 @@
 | Metric | Value |
 | :--- | :--- |
 | **Starting Balance** | INR 1,000,000.00 |
-| **Current Portfolio Value** | **INR 935,102.34** |
+| **Current Portfolio Value** | **INR 932,014.97** |
 | **Available Cash** | INR 1,751.34 |
 | **Total Realized P&L** | INR -98,248.66 (-9.82%) |
 | **Win Rate** | 20.0% (30 Trades) |
@@ -14,12 +14,12 @@
 ## Active Positions
 | Date | Company | Entry Price | Target (+25%) | Trailing Stop (-10%) | Current Price | Unrealized P&L |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-10-08 08:55 | **L&T (Main)** | INR 3626.10 | INR 4532.62 | INR 3802.86 | INR 4163.50 | 14.82% |
-| 2026-10-22 04:46 | **NTPC (Main)** | INR 300.40 | INR 375.50 | INR 298.08 | INR 318.20 | 5.93% |
-| 2026-11-07 09:41 | **Thermax (Ancillary)** | INR 2746.30 | INR 3432.88 | INR 2555.82 | INR 2673.60 | -2.65% |
-| 2026-11-19 07:18 | **BHEL (Main)** | INR 430.25 | INR 537.81 | INR 401.72 | INR 433.75 | 0.81% |
-| 2026-11-23 11:49 | **Graphite India (Ancillary)** | INR 789.90 | INR 987.38 | INR 750.96 | INR 816.55 | 3.37% |
-| 2026-11-25 11:57 | **Kaynes Technology** | INR 2698.00 | INR 3372.50 | INR 2646.00 | INR 2696.60 | -0.05% |
+| 2026-10-08 08:55 | **L&T (Main)** | INR 3626.10 | INR 4532.62 | INR 3802.86 | INR 4113.00 | 13.43% |
+| 2026-10-22 04:46 | **NTPC (Main)** | INR 300.40 | INR 375.50 | INR 298.08 | INR 313.55 | 4.38% |
+| 2026-11-07 09:41 | **Thermax (Ancillary)** | INR 2746.30 | INR 3432.88 | INR 2555.82 | INR 2693.90 | -1.91% |
+| 2026-11-19 07:18 | **BHEL (Main)** | INR 430.25 | INR 537.81 | INR 401.72 | INR 429.30 | -0.22% |
+| 2026-11-23 11:49 | **Graphite India (Ancillary)** | INR 789.90 | INR 987.38 | INR 750.96 | INR 819.00 | 3.68% |
+| 2026-11-25 11:57 | **Kaynes Technology** | INR 2698.00 | INR 3372.50 | INR 2646.00 | INR 2720.00 | 0.82% |
 
 ## Closed Trade History
 | Entry | Exit | Company | Entry Price | Exit Price | Return % | Realized P&L | Reason |
