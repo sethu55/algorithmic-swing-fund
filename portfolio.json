@@ -1,16 +1,16 @@
 {
     "starting_balance": 1000000.0,
-    "cash": 1751.342996185529,
-    "realized_pnl": -98248.65700381449,
+    "cash": 147300.99088350948,
+    "realized_pnl": -102699.00911649055,
     "trades_won": 6,
-    "trades_lost": 24,
+    "trades_lost": 25,
     "active_positions": {
         "L&T (Main)": {
             "entry_date": "2026-10-08 08:55",
             "entry_price": 3626.1,
-            "highest": 4225.4,
+            "highest": 4261.0,
             "target": 4532.625,
-            "stop": 3802.8599999999997
+            "stop": 3834.9
         },
         "NTPC (Main)": {
             "entry_date": "2026-10-22 04:46",
@@ -39,13 +39,6 @@
             "highest": 834.4,
             "target": 987.375,
             "stop": 750.96
-        },
-        "Kaynes Technology": {
-            "entry_date": "2026-11-25 11:57",
-            "entry_price": 2698.0,
-            "highest": 2940.0,
-            "target": 3372.5,
-            "stop": 2646.0
         }
     },
     "closed_trades": [
@@ -347,6 +340,16 @@
             "exit_price": 272.45,
             "ret_pct": -10.704826001313208,
             "pnl": -16057.239001969812,
+            "reason": "Trailing Stop (-10%)"
+        },
+        {
+            "comp": "Kaynes Technology",
+            "entry_date": "2026-11-25 11:57",
+            "exit_date": "2026-12-15 15:44",
+            "entry_price": 2698.0,
+            "exit_price": 2622.0,
+            "ret_pct": -2.9669014084507044,
+            "pnl": -4450.352112676057,
             "reason": "Trailing Stop (-10%)"
         }
     ]
