@@ -29,9 +29,9 @@
         "BHEL (Main)": {
             "entry_date": "2026-11-19 07:18",
             "entry_price": 430.25,
-            "highest": 446.35,
+            "highest": 447.05,
             "target": 537.8125,
-            "stop": 401.71500000000003
+            "stop": 402.345
         },
         "Graphite India (Ancillary)": {
             "entry_date": "2026-11-23 11:49",
