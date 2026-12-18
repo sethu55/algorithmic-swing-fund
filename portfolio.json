@@ -36,9 +36,9 @@
         "Graphite India (Ancillary)": {
             "entry_date": "2026-11-23 11:49",
             "entry_price": 789.9,
-            "highest": 864.1,
+            "highest": 868.35,
             "target": 987.375,
-            "stop": 777.69
+            "stop": 781.515
         }
     },
     "closed_trades": [
