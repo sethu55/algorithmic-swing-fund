@@ -8,9 +8,9 @@
         "L&T (Main)": {
             "entry_date": "2026-10-08 08:55",
             "entry_price": 3626.1,
-            "highest": 4326.4,
+            "highest": 4347.2,
             "target": 4532.625,
-            "stop": 3893.7599999999998
+            "stop": 3912.48
         },
         "NTPC (Main)": {
             "entry_date": "2026-10-22 04:46",
@@ -36,9 +36,9 @@
         "Graphite India (Ancillary)": {
             "entry_date": "2026-11-23 11:49",
             "entry_price": 789.9,
-            "highest": 834.4,
+            "highest": 864.1,
             "target": 987.375,
-            "stop": 750.96
+            "stop": 777.69
         }
     },
     "closed_trades": [
