@@ -6,7 +6,7 @@
 | Metric | Value |
 | :--- | :--- |
 | **Starting Balance** | INR 1,000,000.00 |
-| **Current Portfolio Value** | **INR 933,554.22** |
+| **Current Portfolio Value** | **INR 932,248.83** |
 | **Available Cash** | INR 147,300.99 |
 | **Total Realized P&L** | INR -102,699.01 (-10.27%) |
 | **Win Rate** | 19.4% (31 Trades) |
@@ -16,7 +16,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-10-08 08:55 | **L&T (Main)** | INR 3626.10 | INR 4532.62 | INR 3912.48 | INR 4220.00 | 16.38% |
 | 2026-10-22 04:46 | **NTPC (Main)** | INR 300.40 | INR 375.50 | INR 298.08 | INR 316.20 | 5.26% |
-| 2026-11-07 09:41 | **Thermax (Ancillary)** | INR 2746.30 | INR 3432.88 | INR 2555.82 | INR 2701.60 | -1.63% |
+| 2026-11-07 09:41 | **Thermax (Ancillary)** | INR 2746.30 | INR 3432.88 | INR 2555.82 | INR 2677.70 | -2.50% |
 | 2026-11-19 07:18 | **BHEL (Main)** | INR 430.25 | INR 537.81 | INR 410.13 | INR 451.60 | 4.96% |
 | 2026-11-23 11:49 | **Graphite India (Ancillary)** | INR 789.90 | INR 987.38 | INR 781.51 | INR 783.55 | -0.80% |
 
