@@ -1,9 +1,9 @@
 {
     "starting_balance": 1000000.0,
-    "cash": 147300.99088350948,
-    "realized_pnl": -102699.00911649055,
+    "cash": 145129.54196592502,
+    "realized_pnl": -104870.45803407505,
     "trades_won": 6,
-    "trades_lost": 25,
+    "trades_lost": 26,
     "active_positions": {
         "L&T (Main)": {
             "entry_date": "2026-10-08 08:55",
@@ -33,12 +33,12 @@
             "target": 537.8125,
             "stop": 410.13
         },
-        "Graphite India (Ancillary)": {
-            "entry_date": "2026-11-23 11:49",
-            "entry_price": 789.9,
-            "highest": 868.35,
-            "target": 987.375,
-            "stop": 781.515
+        "Shakti Pumps (Ancillary)": {
+            "entry_date": "2026-12-28 09:44",
+            "entry_price": 343.9,
+            "highest": 343.9,
+            "target": 429.875,
+            "stop": 309.51
         }
     },
     "closed_trades": [
@@ -350,6 +350,16 @@
             "exit_price": 2622.0,
             "ret_pct": -2.9669014084507044,
             "pnl": -4450.352112676057,
+            "reason": "Trailing Stop (-10%)"
+        },
+        {
+            "comp": "Graphite India (Ancillary)",
+            "entry_date": "2026-11-23 11:49",
+            "exit_date": "2026-12-28 09:44",
+            "entry_price": 789.9,
+            "exit_price": 779.65,
+            "ret_pct": -1.447632611723003,
+            "pnl": -2171.448917584504,
             "reason": "Trailing Stop (-10%)"
         }
     ]

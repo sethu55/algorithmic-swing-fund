@@ -6,23 +6,24 @@
 | Metric | Value |
 | :--- | :--- |
 | **Starting Balance** | INR 1,000,000.00 |
-| **Current Portfolio Value** | **INR 932,248.83** |
-| **Available Cash** | INR 147,300.99 |
-| **Total Realized P&L** | INR -102,699.01 (-10.27%) |
-| **Win Rate** | 19.4% (31 Trades) |
+| **Current Portfolio Value** | **INR 930,864.63** |
+| **Available Cash** | INR 145,129.54 |
+| **Total Realized P&L** | INR -104,870.46 (-10.49%) |
+| **Win Rate** | 18.8% (32 Trades) |
 
 ## Active Positions
 | Date | Company | Entry Price | Target (+25%) | Trailing Stop (-10%) | Current Price | Unrealized P&L |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-10-08 08:55 | **L&T (Main)** | INR 3626.10 | INR 4532.62 | INR 3912.48 | INR 4220.00 | 16.38% |
-| 2026-10-22 04:46 | **NTPC (Main)** | INR 300.40 | INR 375.50 | INR 298.08 | INR 316.20 | 5.26% |
-| 2026-11-07 09:41 | **Thermax (Ancillary)** | INR 2746.30 | INR 3432.88 | INR 2555.82 | INR 2677.70 | -2.50% |
-| 2026-11-19 07:18 | **BHEL (Main)** | INR 430.25 | INR 537.81 | INR 410.13 | INR 451.60 | 4.96% |
-| 2026-11-23 11:49 | **Graphite India (Ancillary)** | INR 789.90 | INR 987.38 | INR 781.51 | INR 783.55 | -0.80% |
+| 2026-10-22 04:46 | **NTPC (Main)** | INR 300.40 | INR 375.50 | INR 298.08 | INR 317.15 | 5.58% |
+| 2026-11-07 09:41 | **Thermax (Ancillary)** | INR 2746.30 | INR 3432.88 | INR 2555.82 | INR 2665.50 | -2.94% |
+| 2026-11-19 07:18 | **BHEL (Main)** | INR 430.25 | INR 537.81 | INR 410.13 | INR 450.95 | 4.81% |
+| 2026-12-28 09:44 | **Shakti Pumps (Ancillary)** | INR 343.90 | INR 429.88 | INR 309.51 | INR 343.90 | 0.00% |
 
 ## Closed Trade History
 | Entry | Exit | Company | Entry Price | Exit Price | Return % | Realized P&L | Reason |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-23 11:49 | 2026-12-28 09:44 | **Graphite India (Ancillary)** | INR 789.90 | INR 779.65 | -1.45% | INR -2,171.45 | Trailing Stop (-10%) |
 | 2026-11-25 11:57 | 2026-12-15 15:44 | **Kaynes Technology** | INR 2698.00 | INR 2622.00 | -2.97% | INR -4,450.35 | Trailing Stop (-10%) |
 | 2026-11-19 16:41 | 2026-11-25 11:57 | **Ion Exchange (Main)** | INR 304.60 | INR 272.45 | -10.70% | INR -16,057.24 | Trailing Stop (-10%) |
 | 2026-11-02 09:10 | 2026-11-18 09:06 | **VA Tech Wabag (Main)** | INR 1824.10 | INR 1868.80 | 2.30% | INR 3,450.79 | Trailing Stop (-10%) |
@@ -32,4 +33,3 @@
 | 2026-10-23 05:22 | 2026-11-02 19:28 | **Dixon Technologies** | INR 11353.00 | INR 11000.00 | -3.26% | INR -4,888.97 | Trailing Stop (-10%) |
 | 2026-10-21 07:34 | 2026-11-02 09:10 | **Kirloskar Oil (Ancillary)** | INR 1914.80 | INR 1725.20 | -10.05% | INR -15,077.73 | Trailing Stop (-10%) |
 | 2026-10-12 08:44 | 2026-10-23 05:22 | **Prince Pipes (Ancillary)** | INR 265.45 | INR 248.50 | -6.54% | INR -9,803.07 | Trailing Stop (-10%) |
-| 2026-09-29 09:02 | 2026-10-23 05:22 | **Gujarat Fluoro (Ancillary)** | INR 4406.80 | INR 4099.50 | -7.12% | INR -10,684.97 | Trailing Stop (-10%) |
