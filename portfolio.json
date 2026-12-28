@@ -36,9 +36,9 @@
         "Shakti Pumps (Ancillary)": {
             "entry_date": "2026-12-28 09:44",
             "entry_price": 343.9,
-            "highest": 343.9,
+            "highest": 345.45,
             "target": 429.875,
-            "stop": 309.51
+            "stop": 310.905
         }
     },
     "closed_trades": [
