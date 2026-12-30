@@ -1,9 +1,9 @@
 {
     "starting_balance": 1000000.0,
-    "cash": 145129.54196592502,
-    "realized_pnl": -104870.45803407505,
+    "cash": 132642.58952081704,
+    "realized_pnl": -117357.41047918302,
     "trades_won": 6,
-    "trades_lost": 26,
+    "trades_lost": 27,
     "active_positions": {
         "L&T (Main)": {
             "entry_date": "2026-10-08 08:55",
@@ -19,13 +19,6 @@
             "target": 375.5,
             "stop": 298.08
         },
-        "Thermax (Ancillary)": {
-            "entry_date": "2026-11-07 09:41",
-            "entry_price": 2746.3,
-            "highest": 2839.8,
-            "target": 3432.875,
-            "stop": 2555.82
-        },
         "BHEL (Main)": {
             "entry_date": "2026-11-19 07:18",
             "entry_price": 430.25,
@@ -39,6 +32,13 @@
             "highest": 345.45,
             "target": 429.875,
             "stop": 310.905
+        },
+        "Thermax (Ancillary)": {
+            "entry_date": "2026-12-30 12:08",
+            "entry_price": 2521.8,
+            "highest": 2521.8,
+            "target": 3152.25,
+            "stop": 2269.6200000000003
         }
     },
     "closed_trades": [
@@ -360,6 +360,16 @@
             "exit_price": 779.65,
             "ret_pct": -1.447632611723003,
             "pnl": -2171.448917584504,
+            "reason": "Trailing Stop (-10%)"
+        },
+        {
+            "comp": "Thermax (Ancillary)",
+            "entry_date": "2026-11-07 09:41",
+            "exit_date": "2026-12-30 12:08",
+            "entry_price": 2746.3,
+            "exit_price": 2521.8,
+            "ret_pct": -8.324634963405309,
+            "pnl": -12486.952445107963,
             "reason": "Trailing Stop (-10%)"
         }
     ]
