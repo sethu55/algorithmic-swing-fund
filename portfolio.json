@@ -36,9 +36,9 @@
         "Thermax (Ancillary)": {
             "entry_date": "2026-12-30 12:08",
             "entry_price": 2521.8,
-            "highest": 2521.8,
+            "highest": 2656.5,
             "target": 3152.25,
-            "stop": 2269.6200000000003
+            "stop": 2390.85
         }
     },
     "closed_trades": [

@@ -6,7 +6,7 @@
 | Metric | Value |
 | :--- | :--- |
 | **Starting Balance** | INR 1,000,000.00 |
-| **Current Portfolio Value** | **INR 906,008.15** |
+| **Current Portfolio Value** | **INR 928,223.68** |
 | **Available Cash** | INR 132,642.59 |
 | **Total Realized P&L** | INR -117,357.41 (-11.74%) |
 | **Win Rate** | 18.2% (33 Trades) |
@@ -14,11 +14,11 @@
 ## Active Positions
 | Date | Company | Entry Price | Target (+25%) | Trailing Stop (-10%) | Current Price | Unrealized P&L |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-10-08 08:55 | **L&T (Main)** | INR 3626.10 | INR 4532.62 | INR 3912.48 | INR 4187.50 | 15.48% |
-| 2026-10-22 04:46 | **NTPC (Main)** | INR 300.40 | INR 375.50 | INR 298.08 | INR 312.30 | 3.96% |
-| 2026-11-19 07:18 | **BHEL (Main)** | INR 430.25 | INR 537.81 | INR 410.13 | INR 426.00 | -0.99% |
-| 2026-12-28 09:44 | **Shakti Pumps (Ancillary)** | INR 343.90 | INR 429.88 | INR 310.90 | INR 334.00 | -2.88% |
-| 2026-12-30 12:08 | **Thermax (Ancillary)** | INR 2521.80 | INR 3152.25 | INR 2269.62 | INR 2521.80 | 0.00% |
+| 2026-10-08 08:55 | **L&T (Main)** | INR 3626.10 | INR 4532.62 | INR 3912.48 | INR 4187.00 | 15.47% |
+| 2026-10-22 04:46 | **NTPC (Main)** | INR 300.40 | INR 375.50 | INR 298.08 | INR 317.00 | 5.53% |
+| 2026-11-19 07:18 | **BHEL (Main)** | INR 430.25 | INR 537.81 | INR 410.13 | INR 454.00 | 5.52% |
+| 2026-12-28 09:44 | **Shakti Pumps (Ancillary)** | INR 343.90 | INR 429.88 | INR 310.90 | INR 338.85 | -1.47% |
+| 2026-12-30 12:08 | **Thermax (Ancillary)** | INR 2521.80 | INR 3152.25 | INR 2390.85 | INR 2656.50 | 5.34% |
 
 ## Closed Trade History
 | Entry | Exit | Company | Entry Price | Exit Price | Return % | Realized P&L | Reason |
